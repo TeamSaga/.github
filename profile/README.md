@@ -54,16 +54,7 @@ Developed during **CodeSprintX 2025**, in partnership with **IIT**, **Virtusa**,
 
 3. **Configure environment variables**
 
-   Create `.env.local` and add:
-
-   ```
-   MONGODB_URI=your_mongodb_connection_string
-   TWILIO_ACCOUNT_SID=your_twilio_sid
-   TWILIO_AUTH_TOKEN=your_twilio_auth_token
-   TWILIO_PHONE_NUMBER=your_twilio_phone_number
-   GOOGLE_MAPS_API_KEY=your_google_maps_api_key
-   JWT_SECRET=your_jwt_secret
-   ```
+   Create `.env.local` and add variables
 
 4. **Run the app**
 
